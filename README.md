@@ -2,8 +2,8 @@
 
 Linux 4.9 diagnostic source baseline for M681 and L681. Both revisions target
 one kernel core with separate board DTBs. Android 13 / LineageOS 20 is the
-bring-up target. The primary [mt6755-4.9 branch](https://github.com/nomorecoolnicknames/mtk-t-alps-release-q0-kernel-4.9-lc/tree/mt6755-4.9)
-retains the separate component integration work.
+bring-up target. See the [M3 Note kernel](https://github.com/ReMeizu/android_kernel_meizu_mt6755/tree/lineage-20.0)
+for current LineageOS 20 integration.
 
 This branch exports the publishable source changes selected for the October 5,
 2026 unified kernel build. It is a partial source export, not a complete
