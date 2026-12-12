@@ -19,9 +19,9 @@ depends on the selected configuration, driver bindings and board resources.
 
 ## Choose a device branch
 
-- [M5c ARM64 development](https://github.com/nomorecoolnicknames/mtk-t-alps-release-q0-kernel-4.9-lc/tree/m5c-arm64)
+- [M5c ARM64 development](https://github.com/ReMeizu/android_kernel_meizu_m5s/tree/lineage-20.0-m5c-bringup)
   contains the M5c configuration and GPU platform work.
-- [M5s Linux 4.9](https://github.com/nomorecoolnicknames/mtk-t-alps-release-q0-kernel-4.9-lc/tree/m5s-linux-4.9)
+- [M5s Linux 4.9](https://github.com/ReMeizu/android_kernel_meizu_m5s/tree/lineage-20.0-m5s)
   contains the Yassy panel, MSDC binding and display-map changes, with a checked
   kernel compilation and an explicitly unfinished boot-image integration.
 
@@ -34,8 +34,7 @@ Keep output separate from sources and inspect the generated configuration,
 selected objects and DTB before integrating a boot image.
 
 The upstream [README](README) and [Documentation](Documentation) cover the
-Linux build system. ReMeizu's isolated build tooling is in
-[build-infra](https://github.com/ReMeizu/build-infra).
+Linux build system.
 
 ## Credits and licensing
 
@@ -44,4 +43,4 @@ authors remain credited in Git history and per-file notices. See
 [COPYING](COPYING); individual files may carry additional terms.
 Device firmware, calibration and Android vendor libraries are separate inputs.
 
-[ReMeizu project status](https://github.com/nomorecoolnicknames/remeizu/blob/main/PROJECT_STATUS.md)
+[ReMeizu source index](https://github.com/ReMeizu)
