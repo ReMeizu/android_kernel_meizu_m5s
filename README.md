@@ -45,4 +45,4 @@ authors remain credited in Git history and per-file notices. See
 [COPYING](COPYING); individual files may carry additional terms.
 Device firmware, calibration and Android vendor libraries are separate inputs.
 
-[ReMeizu project status](https://github.com/nomorecoolnicknames/remeizu/blob/main/PROJECT_STATUS.md)
+[ReMeizu source index](https://github.com/ReMeizu)
