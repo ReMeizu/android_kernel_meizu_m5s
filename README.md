@@ -2,9 +2,8 @@
 
 Linux 4.9.188 for the Meizu M5c / MT6737. This branch preserves the runtime
 source and configuration selected by the September 30, 2026 Android 13 ROM
-kernel. The primary [m5c-4.9-a13 branch](https://github.com/nomorecoolnicknames/mtk-t-alps-release-q0-kernel-4.9-lc/tree/m5c-4.9-a13)
-continues separately with newer fence instrumentation, CPU accounting and
-build improvements. This baseline does not replace that work.
+kernel. See the [M5c kernel](https://github.com/ReMeizu/android_kernel_meizu_m5c)
+for current LineageOS 20 integration.
 
 | Component | Driver / interface | Status |
 |---|---|---|
