@@ -51,3 +51,7 @@ arch/arm64/boot/Image.gz-dtb
 initramfs_data.cpio.gz
 
 build*.log
+
+# Local editor sessions and generated dependency files
+.omc/
+*.o.d
