@@ -50,14 +50,10 @@ claim that hardware is broken or absent.
   `mediatek,sys_cirq` (stock has `mediatek,mt6735-sys_cirq`), `mediatek,VENC`,
   `mediatek,mt6735-mcu_biu`, `mediatek,mt67xx-rng`, `mediatek,atf_logger`,
   `mediatek,spm-reserve-memory`. Those drivers find no node on this board.
-- [ReMeizu build infrastructure](https://github.com/ReMeizu/build-infra) provides
-  the Forge-based `kernel` job. Its current M5s recipe compiles the Yassy object,
-  not a complete boot image.
 
 The accepted full compilation used source commit
-[`e2a0b2e`](https://github.com/nomorecoolnicknames/mtk-t-alps-release-q0-kernel-4.9-lc/commit/e2a0b2e51b87ce7aca65775d92c9269df8f27201).
-The later [Blacksmith run](https://github.com/ReMeizu/build-infra/actions/runs/36553547835)
-rebuilt the Yassy object byte-for-byte (`SHA256 2e5164dcaf871fc0a39362995930efec356442becb18b257b5b3eee0f56b488a`).
+[`e2a0b2e`](https://github.com/ReMeizu/android_kernel_meizu_m5s/commit/e2a0b2e51b87ce7aca65775d92c9269df8f27201).
+A later object-only build reproduced the Yassy object byte-for-byte (`SHA256 2e5164dcaf871fc0a39362995930efec356442becb18b257b5b3eee0f56b488a`).
 Subsequent Goodix selector experiments are separate work and are not included in this branch.
 
 ## Next steps
@@ -75,4 +71,4 @@ history. Preserve the original authors and per-file notices. The kernel's
 [COPYING](COPYING) and individual file licenses apply; firmware and Android
 userspace components have separate requirements.
 
-[ReMeizu project status](https://github.com/nomorecoolnicknames/remeizu/blob/main/PROJECT_STATUS.md)
+[ReMeizu source index](https://github.com/ReMeizu)
